@@ -1,6 +1,6 @@
 # The Problem
 Apparently there is something hidden in this image... 
-![This is the image included with the problem.]( https://github.com/runlevelzero/PACTF-2018-Write-Ups/thousand_pic.jpg )
+![This is the image included with the problem.]( thousand_pic.jpg )
 
 ## Hint
 You’re looking for text—how might you look at the text of the image?
