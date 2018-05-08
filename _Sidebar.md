@@ -6,5 +6,6 @@
     * [Go Git It](https://github.com/runlevelzero/PACTF-2018-Write-Ups/wiki/Go-Git-It)
     * [Who Said It?]()
     * [Bad Melody](https://github.com/runlevelzero/PACTF-2018-Write-Ups/wiki/Bad-Melody)
+    * [Beats by Dr. K](https://github.com/runlevelzero/PACTF-2018-Write-Ups/wiki/Beats-by-Dr.-K)
 
 * Round 2 Coming Soon
